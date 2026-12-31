@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "gravitypower",
+  "version": "1.0.0",
+  "name": "Gravity Power",
+  "description": "A superpower to control gravity: launch yourself skyward, slam enemies down and walk away from fall damage.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.gravitypower.GravityPowerMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
